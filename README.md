@@ -1,0 +1,5 @@
+# React + Vite
+
+> npm create vite@latest
+> npm run dev
+> npm i
